@@ -1,0 +1,19 @@
+*** STARTING NEW GAME ***
+*** STARTING NEW GAME ***
+*** STARTING NEW GAME ***
+*** STARTING NEW GAME ***
+*** STARTING NEW GAME ***
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 1111113
+ Seed: EGC6oMWgImSQiyMkAK6m
+ History Seed: C2qUSqYs6iauWqwQy8aO
+ Name Seed: ygwCameaOSKmY6A8w460
+ Creature Seed: gMiEEGKMMgEq6U20uuag
+Nothing has arrived on the calendar.
+The weather has cleared.
+Nothing has arrived on the calendar.
+The weather has cleared.
+*** STARTING NEW GAME ***
+Spring has arrived on the calendar.
+The weather has cleared.
+** Starting Adventure **
