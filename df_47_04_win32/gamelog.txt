@@ -17,3 +17,941 @@ The weather has cleared.
 Spring has arrived on the calendar.
 The weather has cleared.
 ** Starting Adventure **
+*** STARTING NEW GAME ***
+Spring has arrived on the calendar.
+The weather has cleared.
+** Starting Adventure **
+The dwarven child Ral Vutoktinîth is playing make believe.
+The furnace operator Edâm Sibrekezar stands up.
+The furnace operator Tekkud Dorennazush stands up.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Don't waste my time.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): I'm fine.
+The surgeon SÜkzul Tangakdeler stands up.
+The gem cutter Rith Nishtat (to the peasant Tosid Cattenathel): Goodbye.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Bravery is not a strength of mine.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): ... and the elf said, "Are you going to eat that?"
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Don't waste my time.
+The champion Id Roldethdakost (to the mayor Ingish Gusilod): I look splendid today.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): I feel just fine.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Don't waste my time.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Ha ha ha...  You're funny!
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Ha ha ha...  You're funny!
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): I feel well.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): Try to keep an open mind.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Maybe I give up too early sometimes.
+The wood burner Deler Sacatedâm (to the clerk SÜkzul Shovethletmos): It is terrifying.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): ... and the goblin said, "Are you going to eat that?"
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): ... and the elf said, "Are you going to eat that?"
+The champion Id Roldethdakost (to the mayor Ingish Gusilod): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): I could really use a drink.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Greetings.  My name is Tekkud Roughnessriddled.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Ha ha ha...  You're funny!
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Ha ha ha...  You're funny!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): Ah, hello.  I'm Melbil Atticgalley.
+The wood burner Deler Sacatedâm (to the clerk SÜkzul Shovethletmos): It is terrifying.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): Maybe I give up too early sometimes.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Bravery is not a strength of mine.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Ah, hello.  I'm Rith Tradetouch.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): I'm doing fine.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): I get so jealous sometimes.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Ha ha ha...  You're funny!
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Ha ha ha...  You're funny!
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): Everything's alright.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): So, the large roaches and the finch monsters...
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): I don't always do things in the most efficient way.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): I have trouble controlling my temper.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): I'm well.
+The gem cutter Rith Nishtat stands up.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): There is value in a good rivalry, but such danger as well.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Don't waste my time.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): You shouldn't waste your life on revenge.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): ... and the dwarf saw the sun and vomited on the spot!
+The gem setter Cog Dod¢kgÜkãz stands up.
+The champion Id Roldethdakost (to the mayor Ingish Gusilod): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The peasant Tosid Cattenathel stands up.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): I got into an argument.  It makes me very bitter.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Ha ha ha...  You're funny!
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): I don't really want to know.
+You miss the potter Vucar Mistàmnish!
+The peasant Råsen Datanlerteth (to the miner Domas Kizestzulban): No doubt.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): Truly.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): So, the foxes and the echidna men...
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): So, the fox men and the barn owl men...
+The miner Libash Rovodorstist: A battle!  That's alarming!
+The potter Vucar Mistàmnish: I must withdraw!
+The siege operator Edâm Dumatthak: A battle!  What's going on?!
+The swordsdwarf Bâmbul Mamotadil: There's fighting!  I feel very uneasy.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Thank you for your kind words.
+The mechanic Amost Eshimaban: A battle!  I feel very uneasy.
+The peasant Råsen Datanlerteth: There's fighting!  I feel very uneasy.
+The thresher Meng Olinodur: A battle!  I feel very uneasy.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Don't waste my time.
+The tanner Ushat Olonvod: A battle!  That's alarming!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Ha ha ha...  You're funny!
+The fishery worker Bomrek Dod¢kkod: A battle!  I feel very uneasy.
+The surgeon Unib Rçtharshorast: A battle!  That's alarming!
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): So, the water buffalos and the giant hyenas...
+The peasant Tobul Idashustuth: There's fighting!  I feel very uneasy.
+The peasant Råsen Datanlerteth (to the miner Domas Kizestzulban): Goodbye.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): A dwarf attacked a dwarf.  It was inevitable.
+You attack the potter Vucar Mistàmnish but She jumps away!
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): There's fighting!  I feel very uneasy.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): ... and the elves said, "Are you going to eat that?"
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): You might win fame by putting down a wild beast of great renown.  The creature is Fepa Skirtsstable the alligator.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A battle!  That's alarming!
+The potter Vucar Mistàmnish: I must withdraw!
+The peasant Vucar Oslanlorsãth stands up.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): A dwarf attacked a dwarf.  It was inevitable.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Ha ha ha...  You're funny!
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): So, the giant damselflies and the giant cardinal...
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): A dwarf attacked a dwarf.  It was inevitable.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): ... and the dwarf saw the sun and vomited on the spot!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): It is terrifying.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): Don't waste my time.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A dwarf attacked a dwarf.  It was inevitable.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): A dwarf escalated a conflict with a dwarf.  It was inevitable.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Spare me the compliments.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): ... and the goblin said, "Are you going to eat that?"
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): A battle!  That's alarming!
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): A dwarf escalated a conflict with a dwarf.  It was inevitable.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): A dwarf escalated a conflict with a dwarf.  It was inevitable.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A battle!  I feel very uneasy.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Ha ha ha...  You're funny!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Spare me the compliments.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz stands up.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): So, the giant grizzly bear and the crabs...
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Don't waste my time.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): No doubt.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): I'm doing alright.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): The world is safer for travelers when night creatures no longer stalk the darkness.  The Ash of Ghosts is in The Vermilion Jungle.  Seek this place if you hunt Gogol Gravetunnel the Murky Dusts the bleak troll.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A dwarf attacked a dwarf.  It was inevitable.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Don't waste my time.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): It is terrifying.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): A dwarf attacked a dwarf.  It was inevitable.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): I got into an argument.  It makes me bitter.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): No doubt.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): It is terrifying.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A dwarf escalated a conflict with a dwarf.  It was inevitable.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Is there something to be happy about?
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): I'm doing fine.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): It's good to keep pushing forward, but sometimes you just have to know when it's time to stop.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): That isn't funny.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): That isn't funny.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): I agree completely.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): A dwarf attacked a dwarf.  It was inevitable.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the dwarf saw the sun and vomited on the spot!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): A battle!  I feel very uneasy.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): Why must they be so violent?
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Sometimes animals just get out of control.  Leopardmines is in The Forest of Breaching.  Seek this place if you hunt Sal¢ Shriveledmired the dingo.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The potter Vucar Mistàmnish: I must withdraw!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): There's fighting!  What's going on?!
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): One should always return a favor.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): The best way to get what you want out of life is to work for it.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): The giant cave spider silk robe really makes the outfit.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): It is terrifying.
+The surgeon Unib Rçtharshorast stands up.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): There's fighting!  I feel very uneasy.
+The thresher Meng Olinodur stands up.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): So true, so true.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Spare me the compliments.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): I look splendid today.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): It is terrifying.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Do you have dreams?  Tell me a story!
+The peasant Vucar Oslanlorsãth stands up.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): So, the midnight creature and the wolf...
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): The giant cave spider silk robe really makes the outfit.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): ... and the elves said, "Are you going to eat that?"
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): Yes, I want more.  Is that so bad?
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Thank you for your kind words.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Don't waste my time.
+The miller Onget Solonendok (to the armorer Adil Oddomtitthal): Ha ha ha...  You're funny!
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): I feel fine.
+The peasant Råsen Datanlerteth stands up.
+The peasant Vucar Oslanlorsãth stands up.
+The peasant Catten Shuthrazled (to the fish dissector Urdim Vodavuz): A great piece of art is one that moves me.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): An artisan, their materials and the tools to shape them!
+The gelder Sodel Olinärnam (to the peasant Eral Nishumstiz): I've been alright.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): There's fighting!  I feel very uneasy.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): I'm alright.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): The world is safer for travelers when night creatures no longer stalk the darkness.  The Fated Umbra is in The Winter of Wildness.  Seek this place if you hunt Rupola Buryfate the horned monster.
+The siege operator Edâm Dumatthak stands up.
+The potter Vucar Mistàmnish: I must withdraw!
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Thåkut Rigïthlisat (to the animal trainer Mafol Teshkadreg): Spare me the compliments.
+The peasant Catten Shuthrazled (to the fish dissector Urdim Vodavuz): I've been well.
+The gelder Sodel Olinärnam (to the peasant Eral Nishumstiz): I'm doing fine.
+The armorer Adil Oddomtitthal (to the miller Onget Solonendok): So, the koalas and the giant flying squirrels...
+The wood burner Vucar Ekiruzol stands up.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Everything just so in its proper place!
+The peasant Thåkut Rigïthlisat (to the animal trainer Mafol Teshkadreg): Spare me the compliments.
+The peasant Catten Shuthrazled (to the fish dissector Urdim Vodavuz): Sometimes I just don't like somebody.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): I don't really want to know.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): I agree completely.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): Everything's fine.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Don't waste my time.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Just now Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Tobul Idashustuth stands up.
+The peasant Catten Shuthrazled (to the fish dissector Urdim Vodavuz): W... worried?  Do I look worried?
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): I feel fine.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): Try to focus on the practical side of the matter.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): So, the wagon and the reptile man...
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Why must they be so violent?
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): Did you hear the one about the alligator snapping turtle and the sole?
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): So true, so true.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): ... and the elves said, "Are you going to eat that?"
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): There's nothing like a good friend.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): I don't feel like telling you about it.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Don't waste my time.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): Why must they be so violent?
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): The giant cave spider silk cloak really makes the outfit.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): I feel good.
+The miner Libash Rovodorstist stands up.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): I've been alright.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): People can be so angry, and I just don't understand it.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): ... and the goblins said, "Are you going to eat that?"
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Spare me the compliments.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): The world is safer for travelers when night creatures no longer stalk the darkness.  The Ash of Ghosts is in The Vermilion Jungle.  Seek this place if you hunt Gogol Gravetunnel the Murky Dusts the bleak troll.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): So, the koala man and the floating guts...
+The peasant Råsen Datanlerteth stands up.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): Don't waste my time.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): ... and the goblins said, "Are you going to eat that?"
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): It is terrifying.
+The metalcrafter Bâmbul Bukätzuntår stands up.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): I go with the flow sometimes.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Ha ha ha...  You're funny!
+The siege operator Edâm Dumatthak stands up.
+The outpost liaison At°r Fikododkish: A battle!  I feel very uneasy.
+The wood burner Deler Sacatedâm stands up.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): I guess I just don't appreciate art.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): I'm well.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): A ferocious wild animal has been set on us by nature.  The creature is Fepa Skirtsstable the alligator.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): An artisan, their materials and the tools to shape them!
+The gem cutter Rith Nishtat stands up.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): It is terrifying.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): One should always respect the law.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Try to focus on the practical side of the matter.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): A dwarf escalated a conflict with a dwarf.  It was inevitable.
+The leatherworker Bâmbul LÜlalÜth (to the hammerdwarf Fath Ceroltekkud): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): It is terrifying.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): People are basically trustworthy.
+The carpenter Tun Etestekkud (to the siege operator Edâm Dumatthak): I've been fine.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): People can be so angry, and I just don't understand it.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): I feel just fine.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the dwarf saw the sun and vomited on the spot!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): A dwarf escalated a conflict with a dwarf.  It was inevitable.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Who cares what they think?
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): I don't always do things in the most efficient way.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Ha ha ha...  You're funny!
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): Let's drop the argument.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The miner Domas Kizestzulban stands up.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): A dwarf attacked a dwarf.  It was inevitable.
+The potter Vucar Mistàmnish: I must withdraw!
+The leatherworker Bâmbul LÜlalÜth (to the hammerdwarf Fath Ceroltekkud): The steel high boot really makes the outfit.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): A creature of the night has our people cowering in fear.  The Fated Umbra is in The Winter of Wildness.  Seek this place if you hunt Rupola Buryfate the horned monster.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): Be shrewd, but do not lose yourself in guile.
+The carpenter Tun Etestekkud (to the siege operator Edâm Dumatthak): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): ... and the goblin said, "Are you going to eat that?"
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Don't waste my time.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the goblin said, "Are you going to eat that?"
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): A dwarf attacked a dwarf.  It was inevitable.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): It is terrifying.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): So true, so true.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): ... and the dwarf saw the sun and vomited on the spot!
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): ... and the dwarf saw the sun and vomited on the spot!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): I'm good.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): ... and the elves said, "Are you going to eat that?"
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): It is terrifying.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): I can see a place for maintaining decorum, but it's exhausting to live that way.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): ... and the dwarves saw the sun and vomited on the spot!
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): W... worried?  Do I look worried?
+The furnace operator Tekkud Dorennazush stands up.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Ha ha ha...  You're funny!
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): The world is safer for travelers when night creatures no longer stalk the darkness.  Twilightskulls the Urn of Graves is in The Winter of Wildness.  Seek this place if you hunt Anan the night monster.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): Truly.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): ... and the goblins said, "Are you going to eat that?"
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Everything's good.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Vucar Oslanlorsãth stands up.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): It is terrifying.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): Oh, I'm nothing special.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Ha ha ha...  You're funny!
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): I don't really get attached to people.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): Society flourishes when law breakers are punished.
+The siege operator Edâm Dumatthak stands up.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): It is terrifying.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): So true, so true.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Ha ha ha...  You're funny!
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): So, the nightmare and the squid men...
+The thresher Meng Olinodur stands up.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): I'm good.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The miner Libash Rovodorstist (to the peasant Tobul Idashustuth): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): I like to dress well.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): I'm curious.  Tell me everything!
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): So, the giant cheetah and the giant kestrel...
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Everything's alright.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): ... and the dwarf saw the sun and vomited on the spot!
+The peasant Råsen Datanlerteth stands up.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): How I long for the beautiful spectacle of war!
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): Don't waste my time.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak stands up.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): Don't waste my time.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): Fine.  Let's drop the argument.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): ... and the goblin said, "Are you going to eat that?"
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): I'm doing well.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): I'm not much of a decision maker.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): Everything's alright.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): I'm at my best under pressure.
+The peasant Vucar Oslanlorsãth: I got into an argument.  That was satisfying.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Tobul Idashustuth (to the miner Libash Rovodorstist): Goodbye.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The tanner Ushat Olonvod stands up.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Melbil Endokdegâl (to the architect Tekkud Dumatdallith): Ast Praiseboots escalated a conflict with Vucar Portaltraded.  It was inevitable.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Why are they so fixated on these baubles?
+The surgeon Kivish Rçtharmîrul stands up.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): I got into an argument.  That was satisfying.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): ... and the dwarves saw the sun and vomited on the spot!
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): I wonder what they think.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): A dwarf attacked a dwarf.  It was inevitable.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): I've been well.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): I guess I just don't appreciate art.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): I just don't understand these flames of passion people go on about.
+The siege operator Edâm Dumatthak stands up.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Try to focus on the practical side of the matter.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): I'm doing fine.
+The animal trainer Mafol Teshkadreg (to the peasant Thåkut Rigïthlisat): The giant cave spider silk shoe really makes the outfit.
+The peasant Råsen Datanlerteth stands up.
+The swordsdwarf Bâmbul Mamotadil (to the fishery worker Bomrek Dod¢kkod): I was never one to follow advice.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the dwarves saw the sun and vomited on the spot!
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): A dwarf escalated a conflict with a dwarf.  It was inevitable.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): I'm fine.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): No doubt.
+The tanner Ushat Olonvod stands up.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the elf said, "Are you going to eat that?"
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): I don't understand how somebody can become so obsessed by what somebody else has.
+The carpenter Tun Etestekkud stands up.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): I wonder what they think.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): One must always carefully consider the correct course of action.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): I'm well.
+The wood burner Vucar Ekiruzol stands up.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): So, the ocelot and the narwhal...
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Thank you for your kind words.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Try to focus on the practical side of the matter.
+The fishery worker Bomrek Dod¢kkod (to the swordsdwarf Bâmbul Mamotadil): I get so jealous sometimes.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Thank you for your kind words.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The carpenter Tun Etestekkud (to the siege operator Edâm Dumatthak): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): I feel good.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): So, the orca man and the giant skunks...
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): I'm doing well.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Ha ha ha...  You're funny!
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): I feel well.
+The surgeon Unib Rçtharshorast stands up.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The carpenter Tun Etestekkud (to the siege operator Edâm Dumatthak): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): So, the giant walruss and the giant oriole...
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): Yes, I want more.  Is that so bad?
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The thresher Meng Olinodur (to the surgeon Kivish Rçtharmîrul): So true, so true.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The leatherworker Bâmbul LÜlalÜth (to the hammerdwarf Fath Ceroltekkud): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the dwarf saw the sun and vomited on the spot!
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): One must always carefully consider the correct course of action.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): So, the chinchilla man and the giant dragonflies...
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Everything's fine.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Why are they so fixated on these baubles?
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the elf said, "Are you going to eat that?"
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Ha ha ha...  You're funny!
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The peasant Råsen Datanlerteth stands up.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): I need some more excitement in my life.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): I'm alright.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): I'm good.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the dwarf saw the sun and vomited on the spot!
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): Why must they be so violent?
+The mechanic Amost Eshimaban stands up.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Don't bother trying to play on my emotions.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): It's not a gift if you expect something in return.
+The peasant Lokum Saziroram stands up.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The animal trainer Mafol Teshkadreg (to the peasant Thåkut Rigïthlisat): It's not perfect, but it's good enough.  Why fret about it?
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): I don't really get attached to people.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): So, the giant dragonflies and the penguins...
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Who cares what they think?
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Spare me the compliments.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): Ha ha ha...  You're funny!
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The animal trainer Mafol Teshkadreg (to the peasant Thåkut Rigïthlisat): Try to focus on the practical side of the matter.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Thank you for your kind words.
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): I feel fine.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): I am a very, very important person.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): So, the flying squirrel and the bushmaster men...
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): They are so full of all those big words.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): ... and the elves said, "Are you going to eat that?"
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): I've been fine.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The fishery worker Bomrek Dod¢kkod stands up.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): I don't feel like telling you about it.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Ha ha ha...  You're funny!
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): People are basically trustworthy.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Don't waste my time.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the goblin said, "Are you going to eat that?"
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): You are right.  There must be something else to discuss.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): So, the pandas and the black mambas...
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Ha ha ha...  You're funny!
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): I feel fine.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Ha ha ha...  You're funny!
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): Did you hear the one about the giant hamster and the pig brutes?
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): ... and the elves said, "Are you going to eat that?"
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): I don't mind stirring things up.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): Personal freedom must be tempered by other considerations.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): Everything's alright.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Spare me the compliments.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Truly.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): I could tell you all about it!
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Don't waste my time.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): So, the lion and the giant monarch butterflies...
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): I don't really get attached to people.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Spare me the compliments.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): I feel good.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): I was never one to follow advice.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): I'm doing alright.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The gem setter Cog Dod¢kgÜkãz (to the surgeon Unib Rçtharshorast): I feel fine.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Don't waste my time.
+The cook Ushat Mîzirärith (to the furnace operator Tekkud Dorennazush): So, the wombat and the crabs...
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): I wonder what they think.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): So, the little penguins and the puffin men...
+The peasant Lokum Saziroram (to the milker Dåshmab Lolorbavast): One must always carefully consider the correct course of action.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Thank you for your kind words.
+The metalcrafter Bâmbul Bukätzuntår (to the mechanic Amost Eshimaban): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The hammerdwarf Melbil Endokdegâl stands up.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Ha ha ha...  You're funny!
+The peasant Råsen Datanlerteth stands up.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): I feel alright.
+The surgeon Kivish Rçtharmîrul (to the thresher Meng Olinodur): There are times when it is best to keep your feelings to yourself, but I wouldn't want to force it.
+The peasant Vucar Oslanlorsãth (to the gem cutter Rith Nishtat): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Spare me the compliments.
+The potter Vucar Mistàmnish: I must withdraw!
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Ha ha ha...  You're funny!
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): I'm at my best under pressure.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): A few minutes ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Thank you for your kind words.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The gem cutter Rith Nishtat (to the peasant Vucar Oslanlorsãth): Ha ha ha...  You're funny!
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): ... and the dwarf saw the sun and vomited on the spot!
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Ha ha ha...  You're funny!
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): I feel good.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): Not a quarter hour ago Ast Praiseboots attacked Vucar Portaltraded.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Not a quarter hour ago Ast Praiseboots attacked Vucar Portaltraded.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): Not a quarter hour ago Ast Praiseboots attacked Vucar Portaltraded.
+The potter Vucar Mistàmnish: I must withdraw!
+The trapper Limul Kadolluslem (to the peasant Adil Rovodtomàm): ... and the goblins said, "Are you going to eat that?"
+The clerk SÜkzul Shovethletmos stands up.
+The trapper Limul Kadolluslem: A battle!  I feel very uneasy.
+The trapper Limul Kadolluslem (to the peasant Adil Rovodtomàm): The giant cave spider silk cloak really makes the outfit.
+The bone doctor Rimtar Logemarek stands up.
+The trapper Limul Kadolluslem (to the peasant Adil Rovodtomàm): So, the giant chinchilla and the thornback rays...
+The potter Vucar Mistàmnish: I must withdraw!
+The architect Tekkud Dumatdallith stands up.
+The siege operator Edâm Dumatthak stands up.
+The surgeon Kivish Rçtharmîrul stands up.
+The thresher Meng Olinodur stands up.
+The potter Vucar Mistàmnish: I must withdraw!
+The siege operator Edâm Dumatthak stands up.
+The hammerdwarf Melbil Endokdegâl stands up.
+The miner Domas Kizestzulban stands up.
+The peasant Tosid Cattenathel stands up.
+The peasant Lokum Saziroram stands up.
+The peasant Vucar Oslanlorsãth stands up.
+You stand up.
+The clerk SÜkzul Shovethletmos stands up.
+The milker Dåshmab Lolorbavast stands up.
+The gem cutter Rith Nishtat stands up.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Thank you for your kind words.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Ha ha ha...  You're funny!
+The tanner Ushat Olonvod (to the miner Libash Rovodorstist): You are thinking about this all wrong.  We should all be so lucky as to truly master a skill.
+The hammerdwarf Fath Ceroltekkud (to the leatherworker Bâmbul LÜlalÜth): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The surgeon Unib Rçtharshorast (to the gem setter Cog Dod¢kgÜkãz): Ha ha ha...  You're funny!
+Tosid Cattenathel, Peasant is no longer enraged.
+The tanner Ushat Olonvod (to the miner Libash Rovodorstist): I don't agree.  We should all be so lucky as to truly master a skill.
+The surgeon Kivish Rçtharmîrul (to the fishery worker Bomrek Dod¢kkod): The world is safer for travelers when night creatures no longer stalk the darkness.  The Faint Ash is in The Waning Hill.  Seek this place if you hunt Arani the dusk troll.
+The siege operator Edâm Dumatthak (to the carpenter Tun Etestekkud): Thank you for your kind words.
+The tanner Ushat Olonvod (to the miner Libash Rovodorstist): That's not right.  The amount of practice that goes into mastering a skill is so impressive.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Ha ha ha...  You're funny!
+The fishery worker Bomrek Dod¢kkod (to the surgeon Kivish Rçtharmîrul): It is terrifying.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): ... and the goblins said, "Are you going to eat that?"
+The milker Dåshmab Lolorbavast (to the peasant Lokum Saziroram): I'm alright.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The surgeon Kivish Rçtharmîrul (to the fishery worker Bomrek Dod¢kkod): It is terrifying.
+The leatherworker Bâmbul LÜlalÜth (to the hammerdwarf Fath Ceroltekkud): Not one hour ago Ast Praiseboots attacked Vucar Portaltraded.
+The carpenter Tun Etestekkud (to the siege operator Edâm Dumatthak): The alpaca wool right mitten really makes the outfit.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Ha ha ha...  You're funny!
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): I could tell you all about it!
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The fishery worker Bomrek Dod¢kkod (to the surgeon Kivish Rçtharmîrul): ... and the dwarf saw the sun and vomited on the spot!
+The carpenter Tun Etestekkud (to the siege operator Edâm Dumatthak): Not one hour ago Ast Praiseboots attacked Vucar Portaltraded.
+The mechanic Amost Eshimaban (to the metalcrafter Bâmbul Bukätzuntår): I've been alright.
+The wood burner Deler Sacatedâm stands up.
+The furnace operator Tekkud Dorennazush (to the cook Ushat Mîzirärith): Ha ha ha...  You're funny!
+The fishery worker Bomrek Dod¢kkod (to the surgeon Kivish Rçtharmîrul): Not one hour ago Ast Praiseboots attacked Vucar Portaltraded.
+The hammerer Domas Tathtatdod¢k: Hello Ast.  This servant of truth greets you.
+The carpenter Tun Etestekkud (to the siege operator Edâm Dumatthak): The goat leather cloak really makes the outfit.
+The architect Tekkud Dumatdallith (to the hammerdwarf Melbil Endokdegâl): Is there something to be happy about?
+The miner Domas Kizestzulban stands up.
+The outpost liaison At°r Fikododkish (to the clothier Endok Atîlolin): Not one hour ago a dwarf attacked Id Pillardens.
+The outpost liaison At°r Fikododkish (to the clothier Endok Atîlolin): Not one hour ago a dwarf attacked Id Pillardens.
+The militia commander Tulon Zongikut (to the chief medical dwarf Stukos Avallitast): Chlalis is not at war with us, but there is ill-will between our peoples.  The trouble started because of a dispute over the treatment of animals.
+The baroness of Planktheaters Tun Sosadcatten (to the butcher ärith RithbÉsen): A few minutes ago a dwarf attacked a dwarf.
+*** STARTING NEW GAME ***
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 4333333
+ Seed: hnq0H4a2umjxnvFlJITS
+ History Seed: NQGjiKv08Nt8dmFEt9bE
+ Name Seed: R3ILHsVrNiZKShVH5f5E
+ Creature Seed: mNqM60eCS4gdsj0aCNDq
+Nothing has arrived on the calendar.
+The weather has cleared.
+Nothing has arrived on the calendar.
+The weather has cleared.
+** Starting Adventure **
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): Greetings.  My name is Aquov Mutesaints.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): Greetings.  My name is Rozmo Girdlebothers.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Ah, hello.  I'm Orid Shimmerplait.
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): Ah, hello.  I'm Egesh Minebulwarks.
+The human farmer Egesh Borabuslon stands up.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): Ah, hello.  I'm Senre Unitepack.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Ah, hello.  I'm Ustres Covercalmed.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): ... and the goblin said, "Are you going to eat that?"
+The human fisherman Pundik Muthemuk: Greetings.  My name is Pundik Campseizure.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Ha ha ha...  You're funny!
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): Thank you for your kind words.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Spare me the compliments.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): Be happy!
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): ... and the dwarves saw the sun and vomited on the spot!
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I feel good.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Don't waste my time.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Ha ha ha...  You're funny!
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): I've been fine.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I feel fine.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): ... and the dwarves saw the sun and vomited on the spot!
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Don't waste my time.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool cloak really makes the outfit.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large alpaca wool dress really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I've been well.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Spare me the compliments.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I don't mind stirring things up.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): I feel alright.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): I wonder what they think.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): Seems a pleasant enough day out there.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): Try to focus on the practical side of the matter.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I feel alright.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large hemp right mitten really makes the outfit.
+The human weaver Anri Dirludof stands up.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Sometimes I just don't like somebody.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): Thank you for your kind words.
+The human cook Cadi Jubulaslem stands up.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): I'm well.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Why are they so fixated on these baubles?
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): Be happy!
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): We will be successful.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): I'm curious.  Tell me everything!
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I'm not going to change my mind.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Everything's alright.
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): I prefer to be by myself.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): Maybe I give up too early sometimes.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): I feel alright.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Ha ha ha...  You're funny!
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): I'm well.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I'm fine.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): People do get so carried away sometimes, but not I.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Everything's good.
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): Everything's good.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): So, the forgotten beasts and the narwhal men...
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): I'm doing fine.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): I feel fine.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I've been alright.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): There's so much to be done!
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): The large rope reed cloak really makes the outfit.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): ... and the elf said, "Are you going to eat that?"
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Ha ha ha...  You're funny!
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): It's so great when everybody just gets along.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): My trust is earned, and not by many.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): I'm doing well.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): I feel good.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): Thank you for your kind words.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): So, the sea serpents and the shortfin mako sharks...
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Ha ha ha...  You're funny!
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): I don't mind stirring things up.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): The large frill shark leather cloak really makes the outfit.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I'm doing fine.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): ... and the dwarves saw the sun and vomited on the spot!
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): The large alpaca wool right mitten really makes the outfit.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool cloak really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Ha ha ha...  You're funny!
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): Yes, I want more.  Is that so bad?
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): Thank you for your kind words.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large llama wool shoe really makes the outfit.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Ha ha ha...  You're funny!
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human farmer Egesh Borabuslon (to the human farmer Rozmo Bilumac): Thank you for your kind words.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): So, the forgotten beasts and the forgotten beast...
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Spare me the compliments.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): The large eagle leather shoe really makes the outfit.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I feel alright.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): Everything's good.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool right mitten really makes the outfit.
+The human mechanic Hustra Icloslibtu stands up.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): The large rope reed shoe really makes the outfit.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool cloak really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Ha ha ha...  You're funny!
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I've been fine.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): Spare me the compliments.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): So, the hornbills and the forgotten beasts...
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): I'm doing fine.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I'm alright.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): ... and the elves said, "Are you going to eat that?"
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): So, the wombat men and the forgotten beast...
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): Huh?  What was that?
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool cloak really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Ha ha ha...  You're funny!
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I feel alright.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): I'm doing well.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Ha ha ha...  You're funny!
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Ha ha ha...  You're funny!
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): Don't get on my bad side.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): I feel well.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): Be happy!
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): So, the bushtits and the forgotten beasts...
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): There's so much to be done!
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): ... and the goblin said, "Are you going to eat that?"
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Do your duty.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): Yes, I want more.  Is that so bad?
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): I've been alright.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): Ha ha ha...  You're funny!
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): That isn't funny.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Don't waste my time.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): The large frill shark leather cloak really makes the outfit.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): Everything's good.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): I feel well.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large hemp dress really makes the outfit.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): Maybe I give up too early sometimes.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool cloak really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): I'm doing well.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I'm fine.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): Thank you for your kind words.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human gelder Orid Eneaspa (to the human stonecrafter Aquov Oquohkazis): I don't feel like I need to chase anything.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Thank you for your kind words.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): I'm well.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): I encountered a fascinating conundrum recently.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I don't handle pressure well.
+The human stonecrafter Aquov Oquohkazis (to the human gelder Orid Eneaspa): ... and the dwarves saw the sun and vomited on the spot!
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): Everything's fine.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large alpaca wool shoe really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Do your duty.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large hemp cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): My trust is earned, and not by many.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): I don't feel like telling you about it.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): So, the horses and the dwarves...
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): The large moose leather dress really makes the outfit.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I don't handle pressure well.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): You don't care, so don't ask.
+The human surgeon Pobe Atirkamven stands up.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large fox leather left mitten really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Don't waste my time.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large alpaca wool dress really makes the outfit.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): Thank you for your kind words.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human animal caretaker Sug Cerukel stands up.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): Yes, I want more.  Is that so bad?
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): I try to live and behave properly.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Spare me the compliments.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Spare me the compliments.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): ... and the elf said, "Are you going to eat that?"
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): So, the werearmadillo and the porcupine man...
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): I go with the flow sometimes.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): The large alpaca wool dress really makes the outfit.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large llama wool shoe really makes the outfit.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Ha ha ha...  You're funny!
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): Maybe I give up too early sometimes.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Ha ha ha...  You're funny!
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool right mitten really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I feel well.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): Thank you for your kind words.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): So, the forgotten beasts and the serpent fiends...
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): We will be successful.
+The human animal caretaker Sug Cerukel stands up.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): You insult me with your flattery, but let us move on.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human engraver Senre Gillipi stands up.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): It's not a gift if you expect something in return.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): I'm doing well.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): ... and the dwarf saw the sun and vomited on the spot!
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Ha ha ha...  You're funny!
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): The large hemp left mitten really makes the outfit.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large hemp shoe really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I have trouble controlling my temper.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): The large alpaca wool right mitten really makes the outfit.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): The large hemp dress really makes the outfit.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): ... and the goblin said, "Are you going to eat that?"
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): Don't waste my time.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): Thank you for your kind words.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I don't handle pressure well.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): Thank you for your kind words.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): I try to live and behave properly.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Ha ha ha...  You're funny!
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): Sometimes I just don't like somebody.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): Everything's good.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): The large rope reed cloak really makes the outfit.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): I've been fine.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool dress really makes the outfit.
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): You shouldn't waste your life on revenge.
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): I'm concentrating on something.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human animal caretaker Sug Cerukel (to the human surgeon Pobe Atirkamven): I don't handle pressure well.
+The human papermaker Ura Lakaewom (to the human brewer Ustres Opier): Try to focus on the practical side of the matter.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): I've been fine.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Thank you for your kind words.
+The human tanner Alle Fensastinan (to the human siege engineer Setduk Udmaano): The large frill shark leather cloak really makes the outfit.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human wood burner Ini Kisealmo (to the human cook Cadi Jubulaslem): The large alpaca wool cloak really makes the outfit.
+The human surgeon Pobe Atirkamven (to the human animal caretaker Sug Cerukel): I'm at my best under pressure.
+The human farmer Rozmo Bilumac (to the human farmer Egesh Borabuslon): The large alpaca wool right mitten really makes the outfit.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): The large orca leather cloak really makes the outfit.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): ... and the dwarves saw the sun and vomited on the spot!
+The human weaver Anri Dirludof (to the human engraver Senre Gillipi): I'm fine.
+The human siege engineer Setduk Udmaano has become enraged!
+The human siege engineer Setduk Udmaano (to the human tanner Alle Fensastinan): You dare to flatter me?!  This conversation is over.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large rope reed dress really makes the outfit.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Spare me the compliments.
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): So, the banded knifefish and the giant black mamba...
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Ha ha ha...  You're funny!
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human brewer Ustres Opier (to the human papermaker Ura Lakaewom): I've been fine.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): ... and the elves said, "Are you going to eat that?"
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human cook Cadi Jubulaslem (to the human wood burner Ini Kisealmo): Ha ha ha...  You're funny!
+The human engraver Senre Gillipi (to the human weaver Anri Dirludof): I've been well.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Ha ha ha...  You're funny!
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human weaver Anri Dirludof stands up.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool cloak really makes the outfit.
+The human mechanic Hustra Icloslibtu (to the human planter Itni Lonk†d): The large emu leather cloak really makes the outfit.
+The human spinner Rope Motheckacnu (to the human leatherworker Rakel Lecitabo): Spare me the compliments.
+The human planter Itni Lonk†d (to the human mechanic Hustra Icloslibtu): Thank you for your kind words.
+The human leatherworker Rakel Lecitabo (to the human spinner Rope Motheckacnu): The large sheep wool cloak really makes the outfit.
+You stand up.
+You: Greetings.  My name is Kamloc Riderclustered.
+You: How have things been?
+*** STARTING NEW GAME ***
+** Loading Adventurer **
+Spring has arrived on the calendar.
+It has started raining.
+*** STARTING NEW GAME ***
+** Loading Adventurer **
+Spring has arrived on the calendar.
+It has started raining.
+You lie on the ground.
+You stand up.
+You drink the water [3].
+You assume a submissive posture.
+You no longer assume a submissive posture.
+You've found some small creatures.
+You assume a submissive posture.

@@ -221,10 +221,9 @@ Starting the TCP listener.
 Starting IO thread.
 Starting DF input capture thread.
 Listening on port 5000
-TCP listen failed.
 DFHack is running.
 Invoking: gui/no-dfhack-init
-Class not in symbols.xml: 'dfhack_lua_viewscreen@DFHack': vtable = 0x7a1f6634
+Class not in symbols.xml: 'dfhack_lua_viewscreen@DFHack': vtable = 0x71376634
 Invoking: keybinding add Ctrl-F1 hotkeys
 Invoking: keybinding add Alt-F1 hotkeys
 Invoking: keybinding add Ctrl-W twaterlvl
@@ -363,3 +362,5 @@ Invoking: gui/load-screen enable
 Invoking: sc-script add SC_WORLD_LOADED onLoad.init-example
 Invoking: repeat -name warn-starving -time 10 -timeUnits days -command [ warn-starving ]
 Invoking: warn-starving
+Invoking: rmquit 1
+Console is shutting down properly.
